@@ -1,0 +1,32 @@
+{
+  "Buddy": {
+    "breed": "Golden Retriever",
+    "age": "2 years",
+    "description": "Buddy is a friendly Golden Retriever who loves to play fetch and go on walks."
+  },
+  "Luna": {
+    "breed": "Siamese Cat",
+    "age": "1 year",
+    "description": "Luna is a curious and affectionate Siamese cat who enjoys cozy corners."
+  },
+  "Snowball": {
+    "breed": "Dwarf Rabbit",
+    "age": "6 months",
+    "description": "Snowball is a gentle rabbit who loves carrots and soft bedding."
+  },
+  "Chirpy": {
+    "breed": "Parrot",
+    "age": "3 years",
+    "description": "Chirpy is a colorful parrot who enjoys mimicking sounds and talking."
+  },
+  "Peanut": {
+    "breed": "Hamster",
+    "age": "8 months",
+    "description": "Peanut is an active hamster who loves running on his wheel."
+  },
+  "Shelly": {
+    "breed": "Turtle",
+    "age": "5 years",
+    "description": "Shelly is a calm turtle who enjoys basking in the sun."
+  }
+}

@@ -1,0 +1,213 @@
+:root { 
+    --primary: #4e89ae;
+    --secondary: #43658b;
+    --accent: #ed9b40;
+    --light: #f6f5f5;
+    --dark: #313638;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--dark);
+    background-color: var(--light);
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--primary);
+    padding: 15px 0;
+}
+.navbar-brand {
+    font-weight: 700;
+    color: white;
+    font-size: 1.8rem;
+}
+.nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 500;
+    margin: 0 10px;
+    transition: all 0.3s;
+}
+.nav-link:hover {
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                url('https://images.unsplash.com/photo-1548199973-03cce0bbc87b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1500&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+/* Section Title */
+.section-title {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    font-weight: 700;
+    color: var(--primary);
+    position: relative;
+    padding-bottom: 15px;
+}
+.section-title:after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background-color: var(--accent);
+}
+
+/* Card */
+.card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0.15rem 1.75rem rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    margin-bottom: 1.5rem;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 2rem rgba(0, 0, 0, 0.2);
+}
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+.btn-primary:hover {
+    background-color: var(--secondary);
+    border-color: var(--secondary);
+}
+
+/* Features */
+.feature-box {
+    text-align: center;
+    padding: 2rem 1rem;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+    transition: transform 0.3s;
+}
+.feature-box:hover {
+    transform: translateY(-10px);
+}
+.feature-icon {
+    width: 70px;
+    height: 70px;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    font-size: 1.8rem;
+}
+
+/* Ticker */
+.ticker {
+    background-color: var(--secondary);
+    color: white;
+    padding: 10px 0;
+    overflow: hidden;
+}
+.ticker-content {
+    display: inline-block;
+    white-space: nowrap;
+    animation: ticker 20s linear infinite;
+}
+@keyframes ticker {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+}
+
+/* User Welcome */
+.user-welcome {
+    background-color: var(--accent);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 20px;
+    margin-left: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: var(--dark);
+    color: #f1f1f1;
+    padding: 3rem 0 1.5rem;
+}
+footer h5 {
+    color: var(--accent);
+    margin-bottom: 1.2rem;
+    font-weight: 600;
+}
+footer p {
+    color: #ccc;
+    line-height: 1.6;
+}
+footer a {
+    color: #ddd;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+footer hr {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin: 2rem 0;
+}
+footer .social-icons a {
+    display: inline-block;
+    margin-right: 15px;
+    font-size: 1.2rem;
+    color: #ccc;
+    transition: color 0.3s;
+}
+footer .social-icons a:hover {
+    color: var(--accent);
+}
+
+/* Responsive Fixes */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 60px 15px;
+    }
+    .navbar-brand {
+        font-size: 1.5rem;
+    }
+    .card-img-top {
+        height: 180px;
+    }
+    .feature-box {
+        padding: 1.5rem;
+    }
+}
+@media (max-width: 576px) {
+    .hero-section {
+        padding: 40px 10px;
+    }
+    .section-title {
+        font-size: 1.4rem;
+    }
+    .navbar-brand {
+        font-size: 1.3rem;
+    }
+}

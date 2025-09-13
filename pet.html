@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FurEver Care - More Pets</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    body {
+      background-color: #f9f9f9;
+    }
+    .pet-card img {
+      height: 250px;
+      object-fit: cover;
+    }
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+ <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-paw"></i> FurEver Care
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="petowner.html">Pet Owner</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="veterinarian.html">Veterinarian</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="animalshelter.html">Animal Shelter</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Ticker -->
+    <div class="ticker">
+        <div class="container">
+            <div class="ticker-content">
+                <span id="datetime"></span> | <span id="location">Fetching location...</span> | Welcome to FurEver Care - Your complete pet care solution! 
+            </div>
+        </div>
+    </div>
+
+  <!-- Page Header -->
+<!-- Hero Section -->
+<section class="py-5 text-center bg-light">
+  <div class="container">
+      <h2 class="section-title">Meet Our Shelter</h2>
+    <p class="lead">Discover loving pets waiting for their forever homes</p>
+  </div>
+</section>
+
+
+  <!-- Pets Grid -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row">
+        <!-- Pet 1 -->
+        <div class="col-md-4 mb-4">
+          <div class="card pet-card h-100">
+            <img src="img/img 17.jpg" class="card-img-top" alt="Dog">
+            <div class="card-body">
+              <h5 class="card-title">Buddy</h5>
+              <p class="card-text">Golden Retriever, 2 years old, friendly and playful.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Pet 2 -->
+        <div class="col-md-4 mb-4">
+          <div class="card pet-card h-100">
+            <img src="img/img15.jpg" class="card-img-top" alt="Cat">
+            <div class="card-body">
+              <h5 class="card-title">Luna</h5>
+              <p class="card-text">Siamese cat, 1 year old, curious and loving.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Pet 3 -->
+        <div class="col-md-4 mb-4">
+          <div class="card pet-card h-100">
+            <img src="img/img 18.jpg" class="card-img-top" alt="Rabbit">
+            <div class="card-body">
+              <h5 class="card-title">Snowball</h5>
+              <p class="card-text">White and brown rabbitt, 6 months old, calm and adorable.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Pet 4 -->
+        <div class="col-md-4 mb-4">
+          <div class="card pet-card h-100">
+            <img src="img/img 19.jpg" class="card-img-top" alt="Bird">
+            <div class="card-body">
+              <h5 class="card-title">Chirpy</h5>
+              <p class="card-text">Parrot, 3 years old, colorful and talkative.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Pet 5 -->
+        <div class="col-md-4 mb-4">
+          <div class="card pet-card h-100">
+            <img src="img/img 20.jpg" class="card-img-top" alt="Hamster">
+            <div class="card-body">
+              <h5 class="card-title">Peanut</h5>
+              <p class="card-text">Hamster, 8 months old, active and cute.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Pet 6 -->
+        <div class="col-md-4 mb-4">
+          <div class="card pet-card h-100">
+            <img src="img/img 22.jpg" class="card-img-top" alt="Turtle">
+            <div class="card-body">
+              <h5 class="card-title">Shelly</h5>
+              <p class="card-text">Turtle, 5 years old, calm and easy to care for.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-3">
+        <a href="animalshelter.html" class="btn btn-secondary">Back to Shelter</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pet Modal -->
+  <div class="modal fade" id="petModal" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Pet Details</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div id="petDetails"></div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary">Adopt Me</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-4">
+    
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- jQuery Script for Modal -->
+  <script>
+    $(document).ready(function () {
+      let petsData = {};
+
+      // Fetch pets.json file
+      fetch('pets.json')
+        .then(response => response.json())
+        .then(data => {
+          petsData = data;
+        })
+        .catch(error => console.error('Error loading pets.json:', error));
+
+      // Card click event
+      $('.pet-card').click(function () {
+        const petName = $(this).find('.card-title').text();
+        const petImg = $(this).find('img').attr('src');
+        const pet = petsData[petName];
+
+        if (pet) {
+          let petContent = `
+            <img src="${petImg}" height="200px" class="img-fluid mb-3">
+            <h4>${petName}</h4>
+            <p><strong>Breed/Species:</strong> ${pet.breed}</p>
+            <p><strong>Age:</strong> ${pet.age}</p>
+            <p><strong>Description:</strong> ${pet.description}</p>
+          `;
+          $('#petDetails').html(petContent);
+          $('#petModal').modal('show');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
